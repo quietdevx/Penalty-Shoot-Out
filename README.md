@@ -7,14 +7,14 @@ This is a Python project I made while learning Python.
 Creates a terminal game of football. You have to try and score and not get your shot saved.
 
 - **Features**
- ├── tutorial
- ├── goal display
- ├── shooting
- ├── goalkeeper AI
- ├── win checking
- ├── score tracking
- ├── replay/reset
- └── main game flow
+ -tutorial
+ -goal display
+ -shooting
+ -goalkeeper AI
+ -win checking
+ -score tracking
+ -replay/reset
+  -main game flow
 
 - **What I learned**
 
