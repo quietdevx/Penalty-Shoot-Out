@@ -1,12 +1,12 @@
- **Penalty shoot out**
+# Penalty shoot out
 
 This is a Python project I made while learning Python.
 
-- **What it does**
+**What it does**
 
 Creates a terminal game of football. You have to try and score and not get your shot saved.
 
-- **Features**
+ **Features**
  -tutorial
  -goal display
  -shooting
@@ -16,21 +16,21 @@ Creates a terminal game of football. You have to try and score and not get your 
  -replay/reset
   -main game flow
 
-- **What I learned**
+ **What I learned**
 
 - Managing game state.
 - List resetting.
 - Recursion.
 
-- **How to run**
+**How to run**
 
 Download the files and run the Python file.
 
-- **Made with**
+**Made with**
 
 Python
 
-- **Future improvements**
+ **Future improvements**
 
 - More sight readable instruction.
 - Bigger view of the goal.
